@@ -1,8 +1,8 @@
 {
   "productId": "245102487",
   "avg": 5,
-  "count": 2,
-  "updatedAt": "2026-10-30",
+  "count": 3,
+  "updatedAt": "2026-11-30",
   "reviews": [
     {
       "author": "José A.",
@@ -17,6 +17,13 @@
       "text": "Não tenho mais adjetivos para avaliar todas as minhas compras na AEVI. Desde o atendimento até a entrega de uma joia linda são perfeitos. Esse anel é mais do que especial pois é para a minha mãe que vai fazer 90 anos.",
       "date": "2026-04-21",
       "verified": true
+    },
+    {
+      "author": "Dayane",
+      "rating": 5,
+      "text": "Joia impecável, anel de formatura do jeito que eu sempre quis.\nGostaria de destacar o excelente atendimento, desde o momento da escolha da joia, até a entrega. Precisei ajustar o tamanho e fui atendida com toda paciência e agilidade.\nObrigada, equipe Aevi!❤️",
+      "date": "2026-11-29",
+      "verified": false
     }
   ]
 }
