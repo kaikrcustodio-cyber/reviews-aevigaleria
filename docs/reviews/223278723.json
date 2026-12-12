@@ -1,8 +1,8 @@
 {
   "productId": "223278723",
   "avg": 5,
-  "count": 19,
-  "updatedAt": "2026-11-21",
+  "count": 20,
+  "updatedAt": "2026-12-12",
   "reviews": [
     {
       "author": "Douglas B.",
@@ -135,6 +135,13 @@
       "rating": 5,
       "text": "Ótimo produto e atendimento exemplar",
       "date": "2026-11-21",
+      "verified": true
+    },
+    {
+      "author": "Rodolfo H.",
+      "rating": 5,
+      "text": "Excelente produto, qualidade e acabamento ímpar.. muito bonito mesmo !\nÓtimo atendimento e suporte de compra e entrega 👍🏿",
+      "date": "2026-12-12",
       "verified": true
     }
   ]
